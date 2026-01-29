@@ -1,0 +1,33 @@
+
+
+<table class="table" id="viewtable">
+    <thead>
+        <tr>
+            <th scope="col">ID</th>
+            <th scope="col">Name</th>
+            <th scope="col">Room Number</th>
+            <th scope="col">Status</th>
+            <th scope="col">Time</th>
+            <th scope="col">View</th>
+        </tr>
+    </thead>
+   
+    <tbody>
+         {{#each students}}
+        <tr>
+            <th scope="row">{{this.id}}</th>
+            <td>{{this.name}}</td>
+            <td>{{this.room}}</td>
+            <td>{{this.status}}</td>
+            <td>{{this.time}}</td>
+            <td><a class="btn btn-outline-info" href="/admin/admin-profiles/{{this._id}}" role="button">View</a></td>
+        </tr>
+        {{/each}}
+    </tbody>
+ 
+</table>
+<script>
+    $( function () {
+    $('#viewtable').DataTable();
+} );
+</script>

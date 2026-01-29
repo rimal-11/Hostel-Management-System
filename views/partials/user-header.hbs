@@ -1,0 +1,57 @@
+<nav class="navbar navbar-dark bg-dark  ">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">HOSTEL MANAGEMENT</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasDarkNavbar"
+      aria-controls="offcanvasDarkNavbar" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="offcanvasDarkNavbar"
+      aria-labelledby="offcanvasDarkNavbarLabel">
+      <div class="offcanvas-header">
+        {{#if student}}
+
+        <h5 class="offcanvas-title" id="offcanvasDarkNavbarLabel">{{student.name}}</h5>
+        {{else}}
+        <h5 class="offcanvas-title" id="offcanvasDarkNavbarLabel">USER</h5>
+        {{/if}}
+
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="/">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="/user/viewprofile">Profile</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="https://maps.app.goo.gl/upAqsbraBQ4FQMeV6">Locate us</a>
+          </li>
+          
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Hostel Rules
+            </a>
+            <ul class="dropdown-menu dropdown-menu-dark">
+              <li><a class="dropdown-item" href="/admission">Admission and fees</a></li>
+              <li><a class="dropdown-item" href="/rules">General Rules</a></li>
+              <li><a class="dropdown-item" href="/timetable">Timetable</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            {{#if student}}
+            <a class="btn btn-danger" href="/logout" role="button">logout</a>
+            {{else}}
+            <a class="btn btn-primary" href="/login" role="button">login</a>
+            {{/if}}
+          </li>
+
+        </ul>
+      </div>
+    </div>
+  </div>
+
+
+
+</nav>

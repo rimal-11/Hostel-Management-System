@@ -1,0 +1,52 @@
+<h2 class="text-center mt-5">FOOD COUNT</h2>
+<p class="text-center opacity-75">Submit food form for the next day.
+    <button class="btn btn-outline-danger" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasScrolling"
+        aria-controls="offcanvasScrolling">!</button>
+
+<div class="offcanvas offcanvas-start" data-bs-scroll="true" data-bs-backdrop="false" tabindex="-1"
+    id="offcanvasScrolling" aria-labelledby="offcanvasScrollingLabel">
+    <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasScrollingLabel">PLEASE NOTE</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+        <p>This form is not mandatory to be filled if all options are selected as yes. <br>
+            <br>
+            Fill the form for next day before 10pm. <br><br>
+            Kindly note that only one submition is allowed per day.
+        </p>
+    </div>
+</div>
+</p>
+<div class="bd-example tooltip-demo">
+    <form action="/checkoutfood" method="POST" enctype="multipart/form-data">
+        <div class="col-md-6 m-auto">
+            <label for="form label" class="text-primary">BREAKFAST</label>
+            <select class="form-select " aria-label="Default select example" name="breakfast">
+                <option selected>YES</option>
+                <option>NO</option>
+            </select>
+            <label for="form label" class="text-primary">LUNCH</label>
+            <select class="form-select" aria-label="Default select example" name="lunch">
+                <option selected>YES</option>
+                <option>NO</option>
+            </select>
+            <label for="form label" class="text-primary">SNACKS</label>
+            <select class="form-select" aria-label="Default select example" name="snacks">
+                <option selected>YES</option>
+                <option>NO</option>
+            </select>
+            <label for="form label" class="text-primary">DINNER</label>
+            <select class="form-select" aria-label="Default select example" name="dinner">
+                <option selected>YES</option>
+                <option>NO</option>
+            </select>
+
+
+
+            <div class="mb-3">
+                <button class="btn btn-primary mt-3" type="submit">Submit </button>
+            </div>
+        </div>
+
+    </form>

@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en" data-bs-theme="auto">
+
+<head>
+  <script src="../assets/js/color-modes.js"></script>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="">
+  <meta name="author" content="Mark Otto, Jacob Thornton, and Bootstrap contributors">
+  <meta name="generator" content="Hugo 0.122.0">
+  <title>Carousel Template · Bootstrap v5.3</title>
+
+  <link rel="canonical" href="https://getbootstrap.com/docs/5.3/examples/carousel/">
+
+
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3">
+
+  <link href="../assets/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    .bd-placeholder-img {
+      font-size: 1.125rem;
+      text-anchor: middle;
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      user-select: none;
+    }
+
+    @media (min-width: 768px) {
+      .bd-placeholder-img-lg {
+        font-size: 3.5rem;
+      }
+    }
+
+    .b-example-divider {
+      width: 100%;
+      height: 3rem;
+      background-color: rgba(0, 0, 0, .1);
+      border: solid rgba(0, 0, 0, .15);
+      border-width: 1px 0;
+      box-shadow: inset 0 .5em 1.5em rgba(0, 0, 0, .1), inset 0 .125em .5em rgba(0, 0, 0, .15);
+    }
+
+    .b-example-vr {
+      flex-shrink: 0;
+      width: 1.5rem;
+      height: 100vh;
+    }
+
+    .bi {
+      vertical-align: -.125em;
+      fill: currentColor;
+    }
+
+    .nav-scroller {
+      position: relative;
+      z-index: 2;
+      height: 2.75rem;
+      overflow-y: hidden;
+    }
+
+    .nav-scroller .nav {
+      display: flex;
+      flex-wrap: nowrap;
+      padding-bottom: 1rem;
+      margin-top: -1px;
+      overflow-x: auto;
+      text-align: center;
+      white-space: nowrap;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .btn-bd-primary {
+      --bd-violet-bg: #712cf9;
+      --bd-violet-rgb: 112.520718, 44.062154, 249.437846;
+
+      --bs-btn-font-weight: 600;
+      --bs-btn-color: var(--bs-white);
+      --bs-btn-bg: var(--bd-violet-bg);
+      --bs-btn-border-color: var(--bd-violet-bg);
+      --bs-btn-hover-color: var(--bs-white);
+      --bs-btn-hover-bg: #6528e0;
+      --bs-btn-hover-border-color: #6528e0;
+      --bs-btn-focus-shadow-rgb: var(--bd-violet-rgb);
+      --bs-btn-active-color: var(--bs-btn-hover-color);
+      --bs-btn-active-bg: #5a23c8;
+      --bs-btn-active-border-color: #5a23c8;
+    }
+
+    .bd-mode-toggle {
+      z-index: 1500;
+    }
+
+    .bd-mode-toggle .dropdown-menu .active .bi {
+      display: block !important;
+    }
+  </style>
+
+
+  <!-- Custom styles for this template -->
+  <link href="carousel.css" rel="stylesheet">
+</head>
+
+<body>
+
+
+
+  <main>
+
+    <div id="myCarousel" class="carousel slide mt-6 " data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="0" class="active" aria-current="true"
+          aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img class="bd-placeholder-img" width="100%" height="100%" src="\images\jecc3.jpeg" aria-hidden="true"
+            preserveAspectRatio="xMidYMid slice" focusable="false">
+          <rect width="100%" height="100%" fill="var(--bs-secondary-color)" />
+          </svg>
+          <div class="container">
+            <div class="carousel-caption text-start">
+              {{#if student}}
+              <h1>Welcome</h1>
+              <p class="opacity-75">{{student.name}}</p>
+              {{else}}
+              <h1>Welcome to JEC</h1>
+              <p class="opacity-75">Login with your Student ID.</p>
+              <p><a class="btn btn-lg btn-primary" href="/login">Login here</a></p>
+              {{/if}}
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img class="bd-placeholder-img" width="100%" height="100%" src="\images\jecccourt.jpeg" aria-hidden="true"
+            preserveAspectRatio="xMidYMid slice" focusable="false">
+          <rect width="100%" height="100%" fill="var(--bs-secondary-color)" />
+          </svg>
+          <div class="container">
+            <div class="carousel-caption">
+               {{#if student}}
+              <h1>Welcome</h1>
+              <p class="opacity-75">{{student.name}}</p>
+              {{else}}
+              <h1>Welcome to JEC</h1>
+              <p class="opacity-75">Login with your Student ID.</p>
+              <p><a class="btn btn-lg btn-primary" href="/login">Login here</a></p>
+              {{/if}}
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img class="bd-placeholder-img" width="100%" height="100%" src="\images\jeccladies.jpeg" aria-hidden="true"
+            preserveAspectRatio="xMidYMid slice" focusable="false">
+          <rect width="100%" height="100%" fill="var(--bs-secondary-color)" />
+          </svg>
+          <div class="container">
+            <div class="carousel-caption text-end">
+              {{#if student}}
+              <h1>Welcome</h1>
+              <p class="opacity-75">{{student.name}}</p>
+              {{else}}
+              <h1>Welcome to JEC</h1>
+              <p class="opacity-75">Login with your Student ID.</p>
+              <p><a class="btn btn-lg btn-primary" href="/login">Login here</a></p>
+              {{/if}}
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#myCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#myCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+
+
+    <!-- Marketing messaging and featurettes
+  ================================================== -->
+    <!-- Wrap the rest of the page in another container to center all the content. -->
+
+    <div class="container marketing">
+      <!-- Three columns of text below the carousel -->
+      <div class="row">
+        <div class="col-lg-4">
+          <img
+            src="data:image/png;base64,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"
+            class="bd-placeholder-img rounded-circle" width="140" height="140" xmlns="http://www.w3.org/2000/svg"
+            role="img" aria-label="Placeholder" preserveAspectRatio="xMidYMid slice" focusable="false" alt="...">
+          <title>Placeholder</title>
+          <rect width="100%" height="100%" fill="var(--bs-secondary-color)"></rect>
+          </svg>
+          <h2 class="fw-normal">Student Status</h2>
+          <p>To set your current status .</p>
+          <p><a class="btn btn-secondary" href="user/checkstatus">Set »</a></p>
+        </div><!-- /.col-lg-4 -->
+        <div class="col-lg-4">
+          <img
+            src="data:image/png;base64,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"
+            class="bd-placeholder-img rounded-circle" width="140" height="140" xmlns="http://www.w3.org/2000/svg"
+            role="img" aria-label="Placeholder" preserveAspectRatio="xMidYMid slice" focusable="false" alt="...">
+          <title>Placeholder</title>
+          <rect width="100%" height="100%" fill="var(--bs-secondary-color)"></rect>
+          </svg>
+          <h2 class="fw-normal">Food Count</h2>
+          <p> To set your next days food count.</p>
+          <p><a class="btn btn-secondary" href="/user/checkoutfood">Go »</a></p>
+        </div><!-- /.col-lg-4 -->
+        <div class="col-lg-4">
+          <img src="https://cdn2.iconfinder.com/data/icons/india-rupee/64/india_rupee_currency-47-512.png"
+            class="bd-placeholder-img rounded-circle" width="140" height="140" xmlns="http://www.w3.org/2000/svg"
+            role="img" aria-label="Placeholder" preserveAspectRatio="xMidYMid slice" focusable="false" alt="...">
+          <title>Placeholder</title>
+          <rect width="100%" height="100%" fill="var(--bs-secondary-color)"></rect>
+          </svg>
+          <h2 class="fw-normal">Fee Payment</h2>
+          <p>Pay your hostel and mess fee through feebook.</p>
+          <p><a class="btn btn-secondary" href="https://feebook.southindianbank.com/FeeBookUser/org?id=371">Pay »</a>
+          </p>
+        </div><!-- /.col-lg-4 -->
+      </div><!-- /.row -->
+      
+
+      <!-- START THE FEATURETTES -->
+      <hr class="featurette-divider">
+      <div class="row featurette">
+        <div class="col-md-7">
+          <h2 class="featurette-heading fw-normal lh-1">About JEC <span
+              class="text-body-secondary"></span></h2>
+          <p class="lead">We at Jyothi Engineering College are aware that our stakeholders, including students and recruiters, look for reliable information on quality education offered. Jyothi Engineering College is NAAC accredited. The NAAC instrument is developed to objectively assess and grade institutions of higher education. Five of the undergraduate programs offered by Jyothi Engineering College have NBA accreditation, which indicates that we are well recognized for the quality of education we offer. We are periodically evaluated for this stringent NBA accreditation criteria to ensure we sustain the mandated quality levels.
+          </p>
+        </div>
+        <div class="col-md-5">
+          <img class="bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto" width="500"
+            height="500" src="\images\jecc4.jpeg" role="img" aria-label="Placeholder:500x500"
+            preserveAspectRatio="xMidYMid slice" focusable="false">
+          <title>Placeholder</title>
+          <rect width="100%" height="100%" fill="var(--bs-secondary-bg)"></rect><text x="50%" y="50%"
+            fill="var(--bs-secondary-color)" dy=".3em"></text>
+          </svg>
+        </div>
+      </div>
+      <hr class="featurette-divider">
+      <div class="row featurette">
+        <div class="col-md-7 order-md-2">
+          <h2 class="featurette-heading fw-normal lh-1">Boys Hostel<span class="text-body-secondary"> Santhome</span></h2>
+          <p class="lead">Santhome for gents is taken care of by dedicated Catholic Priests. Affectionate discipline,food at moderate rates and neat rooms with modern sanitation are the hallmarks of the Jyothi hostels. Hostels follow dividing system in running the hostel mess. Students Mess committee would decide the menu. A chapel is provided, so that catholic students can attend the daily Holy Mass, prayer meetings etc. </p>
+        </div>
+        <div class="col-md-5 order-md-1">
+          <img class="bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto" width="500"
+            height="500" src="\images\hostel_boys.jpg" role="img" aria-label="Placeholder: 500x500"
+            preserveAspectRatio="xMidYMid slice" focusable="false">
+          <title>Placeholder</title>
+          <rect width="100%" height="100%" fill="var(--bs-secondary-bg)"></rect><text x="50%" y="50%"
+            fill="var(--bs-secondary-color)" dy=".3em"></text>
+          </svg>
+        </div>
+      </div>
+      <hr class="featurette-divider">
+      <div class="row featurette">
+        <div class="col-md-7">
+          <h2 class="featurette-heading fw-normal lh-1">Girls Hostel <span
+              class="text-body-secondary">Marian</span></h2>
+          <p class="lead"> Marian for ladies is taken care of by dedicated Catholic Priests and Sisters.During study time hostelitess are expected to observe complete silence. They must be in their own rooms or in the study hall. For games, facilities are available in the hostel compound itself.</p>
+        </div>
+        <div class="col-md-5">
+          <img class="bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto" width="500"
+            height="500" src="\images\jeccla.jpeg" role="img" aria-label="Placeholder: 500x500"
+            preserveAspectRatio="xMidYMid slice" focusable="false">
+          <title>Placeholder</title>
+          <rect width="100%" height="100%" fill="var(--bs-secondary-bg)"></rect><text x="50%" y="50%"
+            fill="var(--bs-secondary-color)" dy=".3em"></text>
+          </svg>
+        </div>
+      </div>
+
+
+      <hr class="featurette-divider">
+      <div class="row featurette">
+        <div class="col-md-7 order-md-2">
+          <h2 class="featurette-heading fw-normal lh-1">Fitness Centre <span class="text-body-secondary"></span></h2>
+          <p class="lead">The College Fitness Center houses an ultra modern gymnasium, 2000 square feet in plinth area, catering to the needs of the fitness enthusiasts. Staff and students are free to use the gymnasium under the tutelage of professional trainers. Its state-of-the-art equipment includes bench press,peck deck,bicep curl, lateral pulley and body twister machines. A fitness professional possessing the knowledge, skills and abilities for safe and effective exercise and fitness program design, instruction and assistance for the purpose of reaching personal health and fitness goals is appointed to train the needed.</p>
+        </div>
+        <div class="col-md-5 order-md-1">
+          <img class="bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto" width="500"
+            height="500" src="\images\jeccgym.jpeg" role="img" aria-label="Placeholder: 500x500"
+            preserveAspectRatio="xMidYMid slice" focusable="false">
+          <title>Placeholder</title>
+          <rect width="100%" height="100%" fill="var(--bs-secondary-bg)"></rect><text x="50%" y="50%"
+            fill="var(--bs-secondary-color)" dy=".3em"></text>
+          </svg>
+        </div>
+      </div>
+      <hr class="featurette-divider">
+      <div class="row featurette">
+        <div class="col-md-7">
+          <h2 class="featurette-heading fw-normal lh-1">Library <span
+              class="text-body-secondary"></span></h2>
+          <p class="lead">Jyothi Engineering College Central Library has introduced a concept called open Library in the centre of the campus which provides a blend of tradition and modern system with all amenities. It would help students to read & study by enjoying the cool air, sitting in a serene atmosphere surrounded by lush green trees and colourful flowers. Our campus is Wi-Fi enabled & students and faculty can access resources stored in Digital Library, e-journals, e-books and NPTEL videos through their laptop by sitting comfortably in our open library.</p>
+        </div>
+        <div class="col-md-5">
+          <img class="bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto" width="500"
+            height="500" src="\images\jecclibrary.jpeg" role="img" aria-label="Placeholder: 500x500"
+            preserveAspectRatio="xMidYMid slice" focusable="false">
+          <title>Placeholder</title>
+          <rect width="100%" height="100%" fill="var(--bs-secondary-bg)"></rect><text x="50%" y="50%"
+            fill="var(--bs-secondary-color)" dy=".3em"></text>
+          </svg>
+        </div>
+      </div>
+      <hr class="featurette-divider">
+      <!-- /END THE FEATURETTES -->
+    </div><!-- /.container -->
+
+
+
+    <!-- FOOTER -->
+    <footer class="container">
+      <p class="float-end"><a href="#">Back to top</a></p>
+    </footer>
+  </main>
+  <script src="../assets/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,107 @@
+<form class="row g-3" action="/admin/admin-add" method="POST" enctype="multipart/form-data">
+  <div class="col-md-6">
+    <label for="inputid" class="form-label">Student ID</label>
+    <input type="text" class="form-control" id="inputid" name="id">
+  </div>
+  <div class="col-md-6">
+    <label for="inputPassword4" class="form-label">Password</label>
+    <input type="password" class="form-control" id="inputPassword4" name="password">
+  </div>
+  <div class="col-md-6">
+    <label for="inputname" class="form-label">Name</label>
+    <input type="text" class="form-control" id="inputname" name="name">
+  </div>
+  <div class="col-md-6 mt-auto">
+    <label for="dob">DOB:</label>
+    <input type="date" id="dob" name="dob">
+  </div>
+
+  <div class="col-md-6">
+    <label for="inputmob" class="form-label">Mobile Number</label>
+    <input type="text" class="form-control" id="inputmob" name="mobile">
+  </div>
+  <div class="col-md-6">
+    <label for="inputEmail4" class="form-label">Email</label>
+    <input type="email" class="form-control" id="inputEmail4" name="email">
+  </div>
+  <div class="col-12">
+    <label for="inputAddress" class="form-label">Address</label>
+    <input type="text" class="form-control" id="inputAddress" placeholder="Enter House name,Street" name="address">
+  </div>
+  <div class="col-md-4 ">
+    <label for="inputstate" class="form-label">State</label>
+    <input type="text" class="form-control" id="inputstate" name="state">
+  </div>
+
+  <div class="col-md-4">
+    <label for="inputCity" class="form-label">City</label>
+    <input type="text" class="form-control" id="inputCity" name="city">
+  </div>
+  <div class="col-md-4">
+    <label for="inputZip" class="form-label">PIN</label>
+    <input type="text" class="form-control" id="inputZip" name="pin">
+  </div>
+  <div class="col-md-3 mt-auto">
+    <label for="inputsem" class="form-label">Semester</label>
+    <select id="inputsem" class="form-select" name="sem">
+      <option selected>Choose...</option>
+      <option>S1</option>
+      <option>S2</option>
+      <option>S3</option>
+      <option>S4</option>
+      <option>S5</option>
+      <option>S6</option>
+      <option>S7</option>
+      <option>S8</option>
+
+    </select>
+  </div>
+  <div class="col-md-3 mt-auto">
+    <label for="inputbranch" class="form-label">Branch</label>
+    <select id="inputbranch" class="form-select" name="branch">
+      <option selected>Choose...</option>
+      <option>CE</option>
+      <option>CS</option>
+      <option>EE</option>
+      <option>EC</option>
+      <option>ME</option>
+      <option>MR</option>
+      <option>AD</option>
+      <option>CY</option>
+    </select>
+  </div>
+  <div class="col-md-3">
+    <label for="inputroll" class="form-label">Roll Number</label>
+    <input type="text" class="form-control" id="inputroll" name="rollno">
+  </div>
+  <div class="col-md-3">
+    <label for="inputroom" class="form-label">Room Number</label>
+    <input type="text" class="form-control" id="inputroom" name="room">
+  </div>
+
+  <div class="col-md-4">
+    <label for="inputguard" class="form-label">Guardian Name</label>
+    <input type="text" class="form-control" id="inputguard" name="guardianname">
+  </div>
+  <div class="col-md-4">
+    <label for="inputguardmob" class="form-label">Guardian Mobile</label>
+    <input type="text" class="form-control" id="inputguardmob" name="guardianmobile">
+  </div>
+  <div class="col-md-4 ">
+    <label for="inputguardmail" class="form-label">Guardian Email</label>
+    <input type="text" class="form-control" id="inputguardmail" name="guardianemail">
+  </div>
+
+
+  <div class="col-12">
+    <div class="form-check">
+      <input class="form-check-input" type="checkbox" id="gridCheck">
+      <label class="form-check-label" for="gridCheck">
+        Verified the details?
+      </label>
+    </div>
+  </div>
+  <div class="col-12">
+    <button type="submit" class="btn btn-primary">ADD</button>
+  </div>
+</form>

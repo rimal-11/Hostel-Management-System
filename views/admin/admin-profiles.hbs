@@ -1,0 +1,94 @@
+<H1>STUDENT PROFILE</H1>
+
+<table class="table ml-5">
+  <tbody>
+    <tr>
+      <th scope="row">STUDENT ID</th>
+      <td>{{studentone.id}}</td>
+    </tr>
+    <tr>
+      <th scope="row">NAME</th>
+      <td>{{studentone.name}}</td>
+    </tr>
+    <tr>
+      <th scope="row">DOB</th>
+      <td>{{studentone.dob}}</td>
+    </tr>
+    <tr>
+      <th scope="row">MOBILE</th>
+      <td>{{studentone.mobile}}</td>
+    </tr>
+     <tr>
+      <th scope="row">EMAIL</th>
+      <td>{{studentone.email}}</td>
+    </tr>
+     <tr>
+      <th scope="row">ADDRESS</th>
+      <td>{{studentone.address}}</td>
+    </tr>
+
+  </tbody>
+</table>
+
+
+<table class="table ml-5">
+  <thead>
+    <tr>
+      <th scope="col">STATE</th>
+      <th scope="col">CITY</th>
+      <th scope="col">PIN</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>{{studentone.state}}</td>
+      <td>{{studentone.city}}</td>
+      <td>{{studentone.pin}}</td>
+    </tr>
+  </tbody>
+</table>
+
+
+<table class="table ml-5">
+  <thead>
+    <tr>
+      <th scope="col">SEMESTER</th>
+      <th scope="col">BRANCH</th>
+      <th scope="col">ROLL NUMBER</th>
+      <th scope="col">ROOM NUMBER</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>{{studentone.sem}}</td>
+      <td>{{studentone.branch}}</td>
+      <td>{{studentone.rollno}}</td>
+      <td>{{studentone.room}}</td>
+
+    </tr>
+  </tbody>
+</table>
+
+<H1>GUARDIAN DETAILS</H1>
+
+<table class="table ml-5">
+  <tbody>
+    <tr>
+      <th scope="row">GUARDIAN NAME</th>
+      <td>{{studentone.guardianname}}</td>
+    </tr>
+    <tr>
+      <th scope="row">MOBILE</th>
+      <td>{{studentone.guardianmobile}}</td>
+    </tr>
+    <tr>
+      <th scope="row">EMAIL</th>
+      <td>{{studentone.guardianemail}}</td>
+    </tr>
+
+  </tbody>
+</table>
+<div class="d-grid gap-4 col-6 mx-auto mb-5 mt-5">
+  <a class="btn btn-primary" href="/admin/admin-edit/{{studentone._id}}" role="button">Edit Profile</a>
+  <a class="btn btn-danger" onclick="return confirm('Do you want to delete {{studentone.name}} from students list?')" href="/admin/admin-delete/{{studentone._id}}"  role="button">Remove Student</a>
+</div>

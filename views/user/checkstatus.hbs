@@ -1,0 +1,17 @@
+<div class="d-grid gap-2">
+   
+    
+     <a class="btn btn-outline-danger" href="/user/inout?id={{student._id}}&status1=checkedout&name={{student.name}}&guardianmail={{student.guardianemail}}" role="button">CHECK-OUT</a>
+   
+    <a class="btn btn-outline-info" href="/user/inout?id={{student._id}}&status1=checkedin&name={{student.name}}&guardianmail={{student.guardianemail}}" role="button">CHECK-IN</a>
+   
+
+</div>
+<div class="alert alert-danger mt-5" role="alert">
+    <h2>NOTE</h2>
+  <p>An email will be sent to the guardian once you have selected an option.</p>
+  <p>The hostel warden will be verifying the correctness once you update your status.</p>
+  <p>Select the check in option just after entering to the hostel.</p>
+  <p>Select the check out option just before leaving the hostel.</p>
+  <p>guardian email provided is <b>{{student.guardianemail}}</b> </p>
+</div>

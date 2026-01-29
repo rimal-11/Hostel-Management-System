@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en" data-bs-theme="auto">
+
+<head>
+    <script src="../assets/js/color-modes.js"></script>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="">
+    <meta name="author" content="Mark Otto, Jacob Thornton, and Bootstrap contributors">
+    <meta name="generator" content="Hugo 0.122.0">
+    <title>Jumbotron example · Bootstrap v5.3</title>
+
+    <link rel="canonical" href="https://getbootstrap.com/docs/5.3/examples/jumbotron/">
+
+
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3">
+
+    <link href="../assets/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        .bd-placeholder-img {
+            font-size: 1.125rem;
+            text-anchor: middle;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            user-select: none;
+        }
+
+        @media (min-width: 768px) {
+            .bd-placeholder-img-lg {
+                font-size: 3.5rem;
+            }
+        }
+
+        .b-example-divider {
+            width: 100%;
+            height: 3rem;
+            background-color: rgba(0, 0, 0, .1);
+            border: solid rgba(0, 0, 0, .15);
+            border-width: 1px 0;
+            box-shadow: inset 0 .5em 1.5em rgba(0, 0, 0, .1), inset 0 .125em .5em rgba(0, 0, 0, .15);
+        }
+
+        .b-example-vr {
+            flex-shrink: 0;
+            width: 1.5rem;
+            height: 100vh;
+        }
+
+        .bi {
+            vertical-align: -.125em;
+            fill: currentColor;
+        }
+
+        .nav-scroller {
+            position: relative;
+            z-index: 2;
+            height: 2.75rem;
+            overflow-y: hidden;
+        }
+
+        .nav-scroller .nav {
+            display: flex;
+            flex-wrap: nowrap;
+            padding-bottom: 1rem;
+            margin-top: -1px;
+            overflow-x: auto;
+            text-align: center;
+            white-space: nowrap;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        .btn-bd-primary {
+            --bd-violet-bg: #712cf9;
+            --bd-violet-rgb: 112.520718, 44.062154, 249.437846;
+
+            --bs-btn-font-weight: 600;
+            --bs-btn-color: var(--bs-white);
+            --bs-btn-bg: var(--bd-violet-bg);
+            --bs-btn-border-color: var(--bd-violet-bg);
+            --bs-btn-hover-color: var(--bs-white);
+            --bs-btn-hover-bg: #6528e0;
+            --bs-btn-hover-border-color: #6528e0;
+            --bs-btn-focus-shadow-rgb: var(--bd-violet-rgb);
+            --bs-btn-active-color: var(--bs-btn-hover-color);
+            --bs-btn-active-bg: #5a23c8;
+            --bs-btn-active-border-color: #5a23c8;
+        }
+
+        .bd-mode-toggle {
+            z-index: 1500;
+        }
+
+        .bd-mode-toggle .dropdown-menu .active .bi {
+            display: block !important;
+        }
+    </style>
+
+
+</head>
+
+<body>
+ 
+    <main>
+        <div class="container py-4">
+            <header class="pb-3 mb-4 border-bottom">
+                <a href="/" class="d-flex align-items-center text-body-emphasis text-decoration-none">
+                    <span class="fs-4">GENERAL RULES</span>
+                </a>
+            </header>
+
+            <div class="p-5 mb-4 bg-body-tertiary rounded-3">
+                <div class="container-fluid py-5">
+                    <p class="col-md-8 fs-5">1. Hostellers are not permitted to entertain any outsiders in the hostel.
+                        Parents are welcome to visit
+                        the wards only with the prior permission of the warden. <br>
+                        2. Residents are not permitted to go to the rooms of other students and disturb the inmates.Any
+                        complaint in this regard will be dealt with seriously.<br>
+                        3.Rules of modesty and decorum should be strictly followed. Scantily clad movement is
+                        prohibited in
+                        the hostel premises.<br>
+                        4. The hostel will be closed if there are more than four continuous holidays and Hostellers
+                        have to
+                        vacate the rooms.<br>
+                        5. Hostellers are not allowed to collect money or subscriptions of any kind.<br>
+                        6. If a student falls ill, he or she has to inform the warden immediately. Students will be
+                        taken to
+                        the hospital in necessary situations. Parents should make further necessary arrangements in
+                        case their child is admitted in the hospital.<br>
+                        7. Every Hosteller is responsible for his/her valuable articles or ornaments. The authorities
+                        are not
+                        responsible for any loss or damage.<br>
+                        8. Students should not have any contact with the cooks, servants and other employees.<br>
+                        9. Stairs are for moving up and down, not for sitting.<br>
+                        10. Hostellers should not bring any kind of vehicles to the campus / hostel. They are not
+                        allowed to use any vehicles, either one's own or somebody’s.<br>
+                        11. Hostellers are not permitted to take tumblers or plates from the mess hall for personal use.
+                        It’s
+                        violation will be fined.<br>
+                        12. Violation of any rules or damage to any property will attract fines.<br>
+                        13. Perfect silence must be followed during study time. Use of mobile phones are strictly
+                        prohibited during the study time and after 8.45 pm. Apart from the prescribed study time,
+                        ’silence hours’ shall be observed from 8.45 PM to 7.30 AM on all days. Failure to comply with
+                        these rules shall invite serious disciplinary action.<br>
+                        14. Rooms should be kept open during the study time (From 8.45pm to 11.45pm)<br>
+                        15. Food from outside is not entertained in the hostel.<br>
+                        16. If one is absent from any meal, he or she has to register their name in the mess cut
+                        software.<br>
+                        17. Attendance will be taken every day after 8 pm.<br>
+                        18. If one is absent from the hostel, he or she should inform the warden in advance and should
+                        register their name in the appropriate register. Parents have to call the wardens, in order
+                        to avail a mess cut on a working day. Unauthorized absence will result in disciplinary
+                        actions.<br>
+                        19. Hostellers can go out of the hostel only with the prior sanction of the warden and they have
+                        to
+                        record the time of departure and expected time of return in the register at the hostel.<br>
+                        20. It is compulsory that students have to register their name in the “In-Out registers” at the
+                        main gate
+                        when they come and go from the hostel.<br>
+                        21. Staying back in the room during the class hours or practicals is permitted only with the
+                        permission of the warden.<br>
+                        22. Hostellers should keep the room and wall clean. No notices or papers should be stuck on the
+                        walls. Contrary action will attract fines.<br>
+                        23. Keep the shelves, floor and roof neat and tidy. It is compulsory to clean the room once a
+                        week.
+                        There will be a room checking on all wednesdays.<br>
+                        24. No scribbling or painting on the walls or table tops is permitted. Violation will attract
+                        fines.<br>
+                        25. While returning from home after the weekend holidays, hostellers should enter the hostel
+                        between
+                        4.00pm and 6.00pm on sundays or monday morning. If anybody is coming late or early they
+                        should take permission from the hostel warden individually.<br>
+                        26. On working days hostel gates will be closed between 8.50am and 11.40am and from 1.20pm
+                        to 4.00pm<br>
+                        27. Electricity, food, water etc should never be wasted. Fans and Lights should be switched off
+                        as one
+                        leaves the room. Contrary action will attract fines.<br>
+                        28. Everyone is directed to lock the room when one leaves the room.<br>
+                        29. Every hosteller should participate in the common prayers at stipulated time.<br>
+                        30. Catholic students are advised to attend Holy Mass everyday , on Sunday, Monday and
+                        Thursday. Catholic students should attend Holy mass compulsorily.<br>
+                        31. Insubordination, impolite behavior, repeated and willful breach of rules are punishable with
+                        fine,
+                        suspension or even dismissal from the hostel.<br>
+                        32. Use of alcohol, drugs, smoking etc will attract dismissal from the hostel without prior
+                        notice and
+                        further action will be taken as per university rules.</p>
+                </div>
+            </div>
+            <a class="btn btn-secondary" aria-current="page" href="/">Back To Home</a>
+        </div>
+    </main>
+    <script src="../assets/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
